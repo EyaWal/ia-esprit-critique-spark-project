@@ -1,0 +1,15 @@
+# Versions relevées lors de la dernière exécution complète du notebook
+# (Google Colab, 17/12/2026) : Python 3.13.18.
+# PySpark 4 demande Java 17 ou plus installé sur la machine.
+# Java 21.0.13.1 est seulement la version utilisée sur Colab.
+pyspark==4.0.5
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+mlflow==3.18.2
+matplotlib==3.10.0
+seaborn==0.13.2
+openpyxl==3.1.5
+pyarrow==23.0.1
+# RAPIDS (cuDF, cuML) est facultatif : il demande un GPU NVIDIA
+# et s'installe selon la documentation officielle de RAPIDS.
