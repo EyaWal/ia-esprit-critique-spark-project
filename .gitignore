@@ -1,5 +1,5 @@
 # Données : à télécharger depuis la source, non incluses dans le dépôt (voir data/README.md)
-data/*.xlsx
+*.xlsx
 data/*.docx
 data/*.zip
 data/*.pdf

@@ -18,13 +18,11 @@ Le jeu de données est publié sous licence [CC BY 4.0](https://creativecommons.
 
 1. Ouvrir le lien DOI ci-dessus et télécharger le jeu de données.
 2. Le fichier utile s'appelle `1. Data.xlsx`. Le second fichier, `2. Questionnaire.docx` (questionnaire complet), n'est pas nécessaire pour exécuter le code.
-3. Renommer `1. Data.xlsx` en `Data.xlsx`, le nom attendu par le code, et le placer dans ce dossier :
+3. Renommer `1. Data.xlsx` en `Data.xlsx`, le nom attendu par le code.
+4. Sous Google Colab (méthode recommandée), le notebook demande de téléverser `Data.xlsx` au lancement.
+   En local (non testé), placer `Data.xlsx` dans `notebooks/`, à côté du notebook.
 
-```bash
-mv "data/1. Data.xlsx" data/Data.xlsx
-```
-
-Sous Google Colab, le notebook demande de téléverser le fichier s'il ne trouve pas `Data.xlsx`.
+Les fichiers `.xlsx` sont exclus du dépôt par le `.gitignore`.
 
 ## Structure du fichier
 
